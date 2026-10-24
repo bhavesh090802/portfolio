@@ -207,7 +207,7 @@ export const portfolioData = {
         "Published IEEE research paper introducing a high-accuracy ML classification pipeline for handwritten Telugu characters. Leverages contour extraction, morphological filters, and Scikit-learn models.",
       tags: ["Python", "OpenCV", "Scikit-Learn", "Machine Learning", "IEEE Xplore"],
       github: "https://github.com/bhavesh090802/Hanwritten-Telugu-Character-Recognition",
-      paperLink: "https://ieeexplore.ieee.org",
+      paperLink: "https://ieeexplore.ieee.org/document/10515646",
     },
     {
       title: "Handwritten Telugu Recognition: A Detailed Survey",
@@ -217,7 +217,7 @@ export const portfolioData = {
       description:
         "Comprehensive academic literature survey examining state-of-the-art optical character recognition (OCR) and machine learning methodologies for Indic Dravidian handwritten scripts.",
       tags: ["ML Survey", "Indic OCR", "Computer Vision", "STM Journals"],
-      paperLink: "https://stmjournals.com",
+      paperLink: "https://engineeringjournals.stmjournals.in/index.php/JoITI/article/view/7594",
     },
     {
       title: "Netflix-Style OTT Streaming Platform",
