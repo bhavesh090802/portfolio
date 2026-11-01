@@ -122,12 +122,30 @@ export function ExperienceTimeline() {
 
                       {/* Bullet Achievements */}
                       <ul className="space-y-2.5 text-xs sm:text-sm text-slate-600 dark:text-slate-300 mb-5">
-                        {exp.description.map((bullet, bIdx) => (
-                          <li key={bIdx} className="flex items-start gap-2 leading-relaxed">
-                            <ChevronRight className="w-4 h-4 text-indigo-500 shrink-0 mt-0.5" />
-                            <span>{bullet}</span>
-                          </li>
-                        ))}
+                        {exp.description.map((bullet, bIdx) => {
+                          const colonIndex = bullet.indexOf(":");
+                          if (colonIndex !== -1 && colonIndex < 70) {
+                            const title = bullet.slice(0, colonIndex);
+                            const text = bullet.slice(colonIndex + 1);
+                            return (
+                              <li key={bIdx} className="flex items-start gap-2 leading-relaxed">
+                                <ChevronRight className="w-4 h-4 text-indigo-500 shrink-0 mt-0.5" />
+                                <span>
+                                  <strong className="font-semibold text-slate-900 dark:text-white">
+                                    {title}:
+                                  </strong>
+                                  {text}
+                                </span>
+                              </li>
+                            );
+                          }
+                          return (
+                            <li key={bIdx} className="flex items-start gap-2 leading-relaxed">
+                              <ChevronRight className="w-4 h-4 text-indigo-500 shrink-0 mt-0.5" />
+                              <span>{bullet}</span>
+                            </li>
+                          );
+                        })}
                       </ul>
 
                       {/* Tech Stack Badges */}
